@@ -60,6 +60,11 @@ scoreboard objectives add Death_timer dummy
     scoreboard objectives add Game.WinCount dummy
     scoreboard players set $Red Game.WinCount 0
     scoreboard players set $Blue Game.WinCount 0
+# チーム名を登録
+    data modify storage team: A set value "すーぱーふらっと！"
+    data modify storage team: B set value "ハバタクトリ"
+    data modify storage team: C set value "ハムスター愛護団体"
+    data modify storage team: D set value "ポッピンキャンディ☆フィーバー"
 # UIシステム用スコア
     scoreboard objectives add UI.Shop.Timer dummy "チェスト付きトロッコのkillタイマー"
     scoreboard objectives add UUID dummy "識別用ID"

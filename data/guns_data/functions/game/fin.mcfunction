@@ -7,6 +7,10 @@ tag @a remove spec
 tag @a remove isGame
 tag @a remove death
 tag @a remove isArea
+tag @a remove Game.Red
+tag @a remove Game.Blue
+scoreboard players set $Red Game.WinCount 0
+scoreboard players set $Blue Game.WinCount 0
 team leave @a
 clear @a
 execute as @a run spreadplayers -2.5 -16.5 1 4 under -60 true @s

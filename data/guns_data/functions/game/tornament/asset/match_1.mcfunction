@@ -5,3 +5,5 @@ tag ryunoa0129 add Game.Red
 tag Yun_Rine add Game.Red
 data modify storage team: Red set from storage team: D
 
+tag @a[tag=Game.Blue] add isTornament
+tag @a[tag=Game.Red] add isTornament

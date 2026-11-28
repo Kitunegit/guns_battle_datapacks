@@ -2,10 +2,10 @@
 # Red陣営 = Game.Red
 # Blue陣営 = Game.Blue
 
-tag @a remove stay
 team join Blue @a[tag=Game.Blue]
 team join Red @a[tag=Game.Red]
-
+ tag @a[team=Blue] add isGame
+ tag @a[team=Red] add isGame
  function guns_data:game/asset/4v4_pizza
 
 # 非参加者をスぺクに変更

@@ -1,0 +1,1 @@
+scoreboard players add ハムスター愛護団体 Game.WinCount 1

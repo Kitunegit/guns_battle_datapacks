@@ -1,0 +1,1 @@
+scoreboard players add ポッピンキャンディ☆フィーバー Game.WinCount 1

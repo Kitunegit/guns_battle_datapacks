@@ -1,0 +1,1 @@
+scoreboard players add すーぱーふらっと! Game.WinCount 1
